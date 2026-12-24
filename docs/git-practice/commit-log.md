@@ -1,0 +1,9 @@
+# Git practice log
+
+Project: Amazon clone web project
+
+This file records genuine Git workflow practice steps completed on a dedicated training branch. Each entry corresponds to one commit and describes a distinct Git concept or project-maintenance task.
+
+## Practice 01: Record the project purpose and intended users.
+
+Applied this step to the Amazon clone web project repository. Checked the relevant Git state before proceeding and kept the default branch unchanged during practice.
