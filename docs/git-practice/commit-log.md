@@ -7,3 +7,7 @@ This file records genuine Git workflow practice steps completed on a dedicated t
 ## Practice 01: Record the project purpose and intended users.
 
 Applied this step to the Amazon clone web project repository. Checked the relevant Git state before proceeding and kept the default branch unchanged during practice.
+
+## Practice 02: Document the repository folder structure.
+
+Applied this step to the Amazon clone web project repository. Checked the relevant Git state before proceeding and kept the default branch unchanged during practice.
