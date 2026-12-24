@@ -11,3 +11,7 @@ Applied this step to the Amazon clone web project repository. Checked the releva
 ## Practice 02: Document the repository folder structure.
 
 Applied this step to the Amazon clone web project repository. Checked the relevant Git state before proceeding and kept the default branch unchanged during practice.
+
+## Practice 03: Explain how to clone the repository safely.
+
+Applied this step to the Amazon clone web project repository. Checked the relevant Git state before proceeding and kept the default branch unchanged during practice.
