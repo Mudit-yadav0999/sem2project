@@ -19,3 +19,7 @@ Applied this step to the Amazon clone web project repository. Checked the releva
 ## Practice 04: Document how to create a feature branch.
 
 Applied this step to the Amazon clone web project repository. Checked the relevant Git state before proceeding and kept the default branch unchanged during practice.
+
+## Practice 05: Explain the difference between working tree and staging area.
+
+Applied this step to the Amazon clone web project repository. Checked the relevant Git state before proceeding and kept the default branch unchanged during practice.
